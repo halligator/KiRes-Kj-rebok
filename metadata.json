@@ -1,0 +1,7 @@
+{
+  "name": "Kjørebok Pro",
+  "description": "Smart kjørebok med talestyring, automatisk ruteberegning og rapportering.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
